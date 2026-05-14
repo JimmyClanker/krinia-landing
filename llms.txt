@@ -1,0 +1,14 @@
+# Krinia
+
+> Krinia is an AI workflow automation assistant for beauty salons in Italy and Spain. It helps salons manage WhatsApp, phone calls, appointments, customer memory, review replies, offers, social drafts, and weekly reporting with human approval for sensitive outbound actions.
+
+## Public Pages
+
+- [Italian landing](https://krinia.com/) - Main Krinia landing page in Italian.
+- [Spanish landing](https://krinia.com/es) - Krinia landing page in Spanish.
+- [English landing](https://krinia.com/en) - Krinia landing page in English.
+- [Privacy information](https://krinia.com/privacy) - Privacy information for demo requests.
+
+## Contact
+
+- Email: hello@clanksy.ai
